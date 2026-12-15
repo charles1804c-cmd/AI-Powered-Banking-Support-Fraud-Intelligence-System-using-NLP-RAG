@@ -1,0 +1,46 @@
+{
+  "intent": {
+    "accuracy": 100.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "classes": [
+      "Account Access",
+      "Fraud/Unauthorized",
+      "KYC",
+      "Loan"
+    ],
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10
+      ]
+    ],
+    "train_size": 160,
+    "test_size": 40
+  },
+  "sentiment": {
+    "accuracy": 25.0,
+    "f1_score": 0.2591
+  }
+}

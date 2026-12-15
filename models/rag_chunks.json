@@ -1,0 +1,482 @@
+[
+  {
+    "doc_type": "Policy Document",
+    "source": "Fraud Handling Policy",
+    "category": "Fraud",
+    "text": "FRAUD HANDLING POLICY — RETAIL BANKING\nVersion 3.2 | Effective: 01-Jan-2024\nIssuing Authority: Chief Risk Officer\n1. SCOPE\nThis policy applies to all unauthorized transactions, card fraud, UPI fraud, net banking fraud, and identity theft cases reported by retail banking customers.\n2. DEFINITIONS\n2.1 Unauthorized Transaction: Any debit from a customer account not initiated or authorized by the account holder.\n2.2 Card-Present Fraud: Fraudulent transaction using physical card at POS or ATM.\n2.3 Card-Not-Present (CNP) Fraud: Online or MOTO transactions without physical card.\n2.4 Account Takeover: Unauthorized access to customer banking credentials."
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Fraud Handling Policy",
+    "category": "Fraud",
+    "text": "3. CUSTOMER REPORTING PROCESS\n3.1 Customers must report unauthorized transactions within 72 hours via:\n   - Toll-free helpline: 1800-XXX-XXXX (24x7)\n   - Mobile banking application → Report Fraud\n   - Nearest branch\n   - Written complaint to nodal officer\n3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.\n3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.\n3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation."
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Fraud Handling Policy",
+    "category": "Fraud",
+    "text": "4. BANK RESPONSE SLA\n4.1 Acknowledgement: Within 1 working hour of complaint.\n4.2 Card/Account Block: Immediately on customer request, within 30 minutes.\n4.3 Provisional Credit: Within 10 working days for CNP fraud.\n4.4 Investigation completion: 30-45 working days.\n4.5 Final Resolution: Refund or rejection notice within 45 working days.\n5. RISK CLASSIFICATION\nHIGH RISK — Immediate escalation required:\n  - Transaction amount > ₹50,000\n  - Multiple fraudulent transactions\n  - Suspected SIM swap or phishing\n  - Cross-border fraudulent transactions\n  - Account takeover attempt"
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Fraud Handling Policy",
+    "category": "Fraud",
+    "text": "MEDIUM RISK — Senior agent review:\n  - Transaction amount ₹10,000–₹50,000\n  - Single unauthorized recurring charge\n  - Merchant dispute\nLOW RISK — Standard agent handling:\n  - Transaction amount < ₹10,000\n  - Suspected duplicate charge\n  - Subscription dispute\n6. MANDATORY ACTIONS FOR HIGH-RISK CASES\n6.1 Block all payment instruments immediately.\n6.2 Reset net banking and mobile banking credentials.\n6.3 Notify fraud risk team within 1 hour.\n6.4 File SAR (Suspicious Activity Report) with FIU-IND if amount > ₹5L.\n6.5 Preserve all logs and transaction records for 7 years.\n6.6 Initiate chargeback with acquiring bank within 24 hours for card fraud."
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Fraud Handling Policy",
+    "category": "Fraud",
+    "text": "7. CHARGEBACK PROCESS\n7.1 First Presentment: Bank sends dispute to merchant's acquirer.\n7.2 Merchant Response: Merchant has 30 days to respond.\n7.3 Pre-Arbitration: If merchant rejects, bank files pre-arbitration.\n7.4 Arbitration: Final resolution by card network (Visa/Mastercard/RuPay).\n8. CUSTOMER COMMUNICATION STANDARDS\n8.1 Acknowledge within 1 working hour.\n8.2 Provide unique complaint reference number.\n8.3 Update customer every 7 days on investigation progress.\n8.4 Never ask customer to share OTP, PIN, or CVV over phone or email.\n8.5 Use empathetic language; customer is a victim."
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Fraud Handling Policy",
+    "category": "Fraud",
+    "text": "9. REGULATORY COMPLIANCE\n9.1 RBI Master Direction on Limiting Liability of Customers (2017) applies.\n9.2 All fraud cases > ₹1 crore to be reported to RBI within 24 hours.\n9.3 Quarterly fraud MIS to be submitted to Board Risk Committee."
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Kyc Policy",
+    "category": "Kyc",
+    "text": "KYC & AML POLICY — CUSTOMER DUE DILIGENCE\nVersion 5.1 | Effective: 01-Apr-2024\nIssuing Authority: Chief Compliance Officer\n1. REGULATORY FRAMEWORK\nThis policy is governed by:\n  - Prevention of Money Laundering Act (PMLA) 2002\n  - RBI Master Direction on KYC (2016, updated 2023)\n  - FATF Recommendations\n  - Foreign Exchange Management Act (FEMA) 1999\n2. CUSTOMER IDENTIFICATION REQUIREMENTS\n2.1 Officially Valid Documents (OVDs) for Individuals:\n  - Aadhaar (mandatory for resident Indians)\n  - Passport\n  - Driving Licence\n  - Voter's Identity Card\n  - NREGA Job Card\n  - PAN Card (for financial transactions > ₹50,000)"
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Kyc Policy",
+    "category": "Kyc",
+    "text": "2.2 Documents for Non-Individuals (Companies/Firms):\n  - Certificate of Incorporation\n  - Memorandum and Articles of Association\n  - Board Resolution\n  - PAN of entity and all directors/partners\n  - Proof of registered office address\n3. KYC CATEGORIES\n3.1 Simplified KYC: Applicable for low-risk accounts with annual credit < ₹1L.\n3.2 Full KYC: Mandatory for all other accounts. Requires OVD + photograph.\n3.3 Enhanced Due Diligence (EDD): Mandatory for PEP, NRI, high-value, high-risk customers."
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Kyc Policy",
+    "category": "Kyc",
+    "text": "4. PERIODIC KYC REVIEW\n4.1 High Risk customers: Every 2 years\n4.2 Medium Risk customers: Every 8 years\n4.3 Low Risk customers: Every 10 years\n4.4 NRI accounts: Annual review mandatory\n4.5 Dormant accounts: Full KYC on reactivation\n5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP)\n5.1 Customer must be physically present for live video interaction.\n5.2 Liveliness check mandatory — static image not accepted.\n5.3 Facial match with OVD photograph to be conducted.\n5.4 Agent must verify document details live on screen.\n5.5 Session to be recorded and stored for 5 years.\n5.6 Geolocation of customer to be captured during V-CIP."
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Kyc Policy",
+    "category": "Kyc",
+    "text": "6. CONSEQUENCES OF NON-COMPLIANCE\n6.1 Account to be restricted: No credits/debits above ₹10,000.\n6.2 Freeze after 6 months of pending KYC.\n6.3 Account closure after 12 months if KYC not completed.\n6.4 Regulatory reporting to Financial Intelligence Unit (FIU-IND).\n7. CUSTOMER RIGHTS\n7.1 Right to be informed of KYC requirements at account opening.\n7.2 Right to update KYC information at any branch.\n7.3 Right to appeal account freeze decision within 30 days.\n7.4 Right to receive a copy of submitted documents."
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Kyc Policy",
+    "category": "Kyc",
+    "text": "8. STAFF OBLIGATIONS\n8.1 Never photocopy OVDs without customer consent.\n8.2 Mask Aadhaar number (last 4 digits only) in records.\n8.3 Report suspicious customers to Compliance immediately.\n8.4 Maintain customer confidentiality as per IT Act 2000."
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Loan Processing Policy",
+    "category": "Loan",
+    "text": "RETAIL LOAN PROCESSING POLICY\nVersion 4.0 | Effective: 01-Jan-2024\nIssuing Authority: Head of Retail Credit\n1. LOAN PRODUCT CATEGORIES\n1.1 Home Loan: Up to ₹5 crore, tenure up to 30 years, LTV max 80%\n1.2 Personal Loan: Up to ₹30L, tenure up to 5 years, unsecured\n1.3 Car Loan: Up to ₹50L, tenure up to 7 years, vehicle as collateral\n1.4 Education Loan: Up to ₹20L (domestic), ₹40L (abroad), moratorium during study\n1.5 Business Loan: Up to ₹2 crore, secured/unsecured, tenure up to 7 years"
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Loan Processing Policy",
+    "category": "Loan",
+    "text": "2. ELIGIBILITY CRITERIA\n2.1 Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed)\n2.2 Minimum CIBIL Score:\n  - Home Loan: 700\n  - Personal Loan: 720\n  - Car Loan: 680\n  - Business Loan: 700\n2.3 Minimum Income:\n  - Salaried: ₹25,000/month net take-home\n  - Self-employed: ₹3L annual net profit (ITR-based)\n2.4 Employment stability: Minimum 2 years with current employer (salaried)\n3. DOCUMENT CHECKLIST\n3.1 Common documents (all loans):\n  - KYC documents (Aadhaar + PAN)\n  - Last 6-month bank statement\n  - Last 3-month salary slips (salaried) / Last 2-year ITR (self-employed)\n  - Loan application form"
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Loan Processing Policy",
+    "category": "Loan",
+    "text": "3.2 Additional (Home Loan):\n  - Property documents, Title deed, Sale agreement\n  - NOC from builder/society\n  - Approved building plan\n3.3 Additional (Business Loan):\n  - GST returns (last 2 years)\n  - Audited balance sheet\n  - Business continuity proof (min 3 years)\n4. PROCESSING TIMELINE\n4.1 Personal Loan (pre-approved): Same day disbursement\n4.2 Personal Loan (standard): 3-5 working days\n4.3 Home Loan: 15-21 working days (subject to legal/technical verification)\n4.4 Car Loan: 2-3 working days after delivery challan\n4.5 Business Loan: 7-10 working days"
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Loan Processing Policy",
+    "category": "Loan",
+    "text": "5. INTEREST RATES (Indicative, subject to RBI policy)\n5.1 Home Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR)\n5.2 Personal Loan: 10.5% – 18% p.a. (based on credit profile)\n5.3 Car Loan: 8.75% – 11% p.a.\n5.4 Education Loan: 8.5% – 12% p.a.\n5.5 Business Loan: 11% – 16% p.a."
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Loan Processing Policy",
+    "category": "Loan",
+    "text": "6. REJECTION REASONS & CUSTOMER COMMUNICATION\n6.1 Low credit score: Advise customer to clear dues, avoid new credit, wait 6 months.\n6.2 Insufficient income: Advise add co-applicant or opt for lower loan amount.\n6.3 Document deficiency: Provide specific document list; customer can reapply within 30 days.\n6.4 Negative credit history: Advise seek credit counselling; wait 12 months.\n6.5 All rejection letters must be issued within 3 working days of decision."
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Loan Processing Policy",
+    "category": "Loan",
+    "text": "7. FORECLOSURE & PART-PREPAYMENT\n7.1 Floating rate loans: No foreclosure charges (as per RBI directive).\n7.2 Fixed rate personal loans: 2% of outstanding principal.\n7.3 Part-prepayment: Minimum ₹10,000; maximum 3 times per year.\n7.4 No-dues certificate: Issued within 7 working days of final payment.\n8. GRIEVANCE REDRESSAL\n8.1 Level 1: Branch manager — resolution within 5 working days.\n8.2 Level 2: Nodal Officer — resolution within 15 working days.\n8.3 Level 3: Banking Ombudsman — if unresolved within 30 days."
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Refund Dispute Policy",
+    "category": "Refund",
+    "text": "REFUND & DISPUTE RESOLUTION POLICY\nVersion 2.3 | Effective: 15-Mar-2024\nIssuing Authority: Head of Customer Experience\n1. SCOPE\nThis policy covers disputes related to:\n  - Failed transactions (amount debited, not credited to beneficiary)\n  - Duplicate charges\n  - Merchant disputes (goods/services not received)\n  - ATM cash-not-dispensed complaints\n  - UPI failure reversals"
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Refund Dispute Policy",
+    "category": "Refund",
+    "text": "2. AUTO-REVERSAL TIMELINES (RBI Mandate)\n2.1 UPI failed transactions: Auto-reversal within T+1 business day\n2.2 IMPS failed transactions: Auto-reversal within T+1 business day\n2.3 NEFT failed transactions: Auto-reversal within 2 hours on same day / next working day\n2.4 Card declined transactions: Immediate (no amount deducted)\n2.5 ATM cash-not-dispensed: T+5 working days auto-credit (₹100/day penalty if delayed)"
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Refund Dispute Policy",
+    "category": "Refund",
+    "text": "3. MERCHANT DISPUTE PROCESS\n3.1 Customer raises dispute within 30 days of transaction.\n3.2 Bank raises chargeback with card network within 5 days.\n3.3 Provisional credit within 10 working days (amounts > ₹1,000).\n3.4 If merchant provides valid proof: Chargeback rejected, provisional credit reversed.\n3.5 Final resolution within 45 working days.\n4. REFUND MODES\n4.1 Original payment mode preferred (card refund to card, UPI to source account).\n4.2 NEFT if original mode unavailable.\n4.3 Cheque in exceptional cases (account closed, etc.).\n4.4 No cash refunds above ₹2,000."
+  },
+  {
+    "doc_type": "Policy Document",
+    "source": "Refund Dispute Policy",
+    "category": "Refund",
+    "text": "5. ESCALATION MATRIX\n5.1 Frontline Agent: Handle standard disputes (< ₹10,000, < 30 days old).\n5.2 Senior Agent: Disputes ₹10,000–₹1,00,000 or > 30 days.\n5.3 Nodal Officer: > ₹1,00,000 or unresolved after 15 days.\n5.4 Grievance Redressal Officer: Legal notices, media complaints, ombudsman cases.\n6. CUSTOMER COMPENSATION\n6.1 If ATM delay > 5 days: ₹100 per day credited automatically.\n6.2 If bank error causes loss: Full amount + 2% per annum interest from transaction date.\n6.3 NEFT/RTGS wrong credit (bank error): Full refund within 2 working days.\n6.4 NACH mandate wrong debit: Refund + ₹500 compensation per incident."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10001 (Fraud/Unauthorized)",
+    "category": "Fraud/Unauthorized",
+    "text": "Category: Fraud/Unauthorized | Risk: High\nCustomer Query: I see a transaction of ₹999 I didn't make on 25-Apr-2023\nResolution: Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT126225). Refund initiated within 7-10 working days after investigation."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10006 (Fraud/Unauthorized)",
+    "category": "Fraud/Unauthorized",
+    "text": "Category: Fraud/Unauthorized | Risk: High\nCustomer Query: There's an ATM withdrawal of ₹5,000 from Bangalore but I'm in Ahmedabad\nResolution: Location mismatch confirmed. ATM transaction flagged. Temporary hold placed on debit card. Branch visit requested with ID for card replacement."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10011 (Fraud/Unauthorized)",
+    "category": "Fraud/Unauthorized",
+    "text": "Category: Fraud/Unauthorized | Risk: High\nCustomer Query: I received an OTP but never requested it\nResolution: OTP triggered without user action — possible phishing or SIM swap attempt. Account access temporarily suspended. Customer advised to contact nearest branch."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10016 (Fraud/Unauthorized)",
+    "category": "Fraud/Unauthorized",
+    "text": "Category: Fraud/Unauthorized | Risk: Medium\nCustomer Query: My card was charged ₹999 by an unknown merchant\nResolution: Merchant identified as third-party aggregator. Charge disputed. Provisional credit of ₹999 applied. Merchant notified for chargeback."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10021 (Fraud/Unauthorized)",
+    "category": "Fraud/Unauthorized",
+    "text": "Category: Fraud/Unauthorized | Risk: Medium\nCustomer Query: I got a message that ₹15,000 was debited but I didn't shop\nResolution: SMS alert verified in system. Transaction traced to recurring subscription. Customer advised to cancel subscription or raise dispute."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10026 (Fraud/Unauthorized)",
+    "category": "Fraud/Unauthorized",
+    "text": "Category: Fraud/Unauthorized | Risk: High\nCustomer Query: Multiple small transactions from my account I don't recognize\nResolution: Pattern of micro-transactions detected — possible card skimming. Card blocked. New card dispatched. FIR lodged on behalf of customer."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10031 (Fraud/Unauthorized)",
+    "category": "Fraud/Unauthorized",
+    "text": "Category: Fraud/Unauthorized | Risk: High\nCustomer Query: Someone used my credit card online without my knowledge\nResolution: Card-not-present fraud detected. Credit card blocked. Dispute filed. Refund processed in 5-7 days after merchant response."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10036 (Fraud/Unauthorized)",
+    "category": "Fraud/Unauthorized",
+    "text": "Category: Fraud/Unauthorized | Risk: Low\nCustomer Query: I found a duplicate charge of ₹999 on my statement\nResolution: Duplicate charge confirmed by payment processor. Full refund credited to account within 3 business days."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10041 (Fraud/Unauthorized)",
+    "category": "Fraud/Unauthorized",
+    "text": "Category: Fraud/Unauthorized | Risk: Low\nCustomer Query: I never signed up for this subscription but ₹5,000 is charged monthly\nResolution: Recurring mandate identified. Mandate cancelled. Last 3 months of charges refunded. Customer informed of opt-out process."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10046 (Fraud/Unauthorized)",
+    "category": "Fraud/Unauthorized",
+    "text": "Category: Fraud/Unauthorized | Risk: High\nCustomer Query: My UPI ID was used to transfer money without my consent\nResolution: UPI transaction flagged. Complaint raised with NPCI. Account temporarily restricted. Customer advised to change UPI PIN immediately."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10051 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Low\nCustomer Query: What is the status of my home loan application #TKT128276?\nResolution: Loan application #TKT128276 is under credit appraisal. Verification of property documents pending. Expected decision within 5 working days."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10052 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Low\nCustomer Query: What is the status of my home loan application #TKT497519?\nResolution: Loan application #TKT497519 is under credit appraisal. Verification of property documents pending. Expected decision within 5 working days."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10053 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Low\nCustomer Query: What is the status of my home loan application #TKT593152?\nResolution: Loan application #TKT593152 is under credit appraisal. Verification of property documents pending. Expected decision within 5 working days."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10054 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Low\nCustomer Query: What is the status of my home loan application #TKT979995?\nResolution: Loan application #TKT979995 is under credit appraisal. Verification of property documents pending. Expected decision within 5 working days."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10055 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Low\nCustomer Query: What is the status of my home loan application #TKT904150?\nResolution: Loan application #TKT904150 is under credit appraisal. Verification of property documents pending. Expected decision within 5 working days."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10056 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Low\nCustomer Query: My personal loan was approved but I haven't received the amount\nResolution: Loan disbursement scheduled. Delay due to NACH mandate registration. Amount to be credited within 48 hours."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10061 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Low\nCustomer Query: Why was my loan application rejected?\nResolution: Application reviewed. Rejection due to low CIBIL score (540). Recommended: clear existing dues, re-apply after 6 months."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10062 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Low\nCustomer Query: Why was my loan application rejected?\nResolution: Application reviewed. Rejection due to low CIBIL score (634). Recommended: clear existing dues, re-apply after 6 months."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10063 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Low\nCustomer Query: Why was my loan application rejected?\nResolution: Application reviewed. Rejection due to low CIBIL score (525). Recommended: clear existing dues, re-apply after 6 months."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10064 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Low\nCustomer Query: Why was my loan application rejected?\nResolution: Application reviewed. Rejection due to low CIBIL score (640). Recommended: clear existing dues, re-apply after 6 months."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10065 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Low\nCustomer Query: Why was my loan application rejected?\nResolution: Application reviewed. Rejection due to low CIBIL score (480). Recommended: clear existing dues, re-apply after 6 months."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10066 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Medium\nCustomer Query: I applied for a business loan 3 weeks ago and heard nothing\nResolution: Application under enhanced due diligence. Additional documents requested via email. Please submit GST returns for last 2 years."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10071 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Low\nCustomer Query: Can I get an education loan for my child?\nResolution: Education loan schemes available for recognized institutions. Loan up to ₹20L for domestic courses. Connect to nearest branch for application."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10076 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Medium\nCustomer Query: My EMI was deducted twice this month\nResolution: Duplicate EMI deduction confirmed. Extra amount of ₹15,000 to be refunded within 3 working days."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10077 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Medium\nCustomer Query: My EMI was deducted twice this month\nResolution: Duplicate EMI deduction confirmed. Extra amount of ₹2,000 to be refunded within 3 working days."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10079 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Medium\nCustomer Query: My EMI was deducted twice this month\nResolution: Duplicate EMI deduction confirmed. Extra amount of ₹5,000 to be refunded within 3 working days."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10080 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Medium\nCustomer Query: My EMI was deducted twice this month\nResolution: Duplicate EMI deduction confirmed. Extra amount of ₹10,000 to be refunded within 3 working days."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10081 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Low\nCustomer Query: I want to foreclose my car loan\nResolution: Foreclosure request received. Outstanding principal: ₹500. Foreclosure charges: 2% of outstanding. No-dues certificate issued upon full payment."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10082 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Low\nCustomer Query: I want to foreclose my car loan\nResolution: Foreclosure request received. Outstanding principal: ₹3,500. Foreclosure charges: 2% of outstanding. No-dues certificate issued upon full payment."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10083 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Low\nCustomer Query: I want to foreclose my car loan\nResolution: Foreclosure request received. Outstanding principal: ₹15,000. Foreclosure charges: 2% of outstanding. No-dues certificate issued upon full payment."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10085 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Low\nCustomer Query: I want to foreclose my car loan\nResolution: Foreclosure request received. Outstanding principal: ₹25,000. Foreclosure charges: 2% of outstanding. No-dues certificate issued upon full payment."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10086 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Medium\nCustomer Query: My loan top-up request has been pending for 2 weeks\nResolution: Top-up application under review. Income documents pending verification. Customer to submit latest 3-month salary slips."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10091 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: Low\nCustomer Query: Interest rate on my loan seems higher than agreed\nResolution: Loan agreement reviewed. Rate of interest matches agreed terms. Variation due to MCLR reset — customer informed as per RBI guidelines."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10096 (Loan)",
+    "category": "Loan",
+    "text": "Category: Loan | Risk: High\nCustomer Query: I want to restructure my loan due to job loss\nResolution: Moratorium request initiated under RBI COVID restructuring guidelines. EMI holiday of 3 months granted. Interest capitalised during moratorium period."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10101 (KYC)",
+    "category": "KYC",
+    "text": "Category: KYC | Risk: Medium\nCustomer Query: My account is frozen because of KYC but I submitted documents\nResolution: Documents received but not yet verified. Account unfreezing expected within 48 hours. Customer to re-submit Aadhaar and PAN via net banking portal."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10106 (KYC)",
+    "category": "KYC",
+    "text": "Category: KYC | Risk: Low\nCustomer Query: I can't complete video KYC — the link keeps failing\nResolution: Video KYC link re-sent to registered mobile. Alternatively, visit branch with original Aadhaar and PAN."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10111 (KYC)",
+    "category": "KYC",
+    "text": "Category: KYC | Risk: Medium\nCustomer Query: Why is my KYC showing as incomplete even after Aadhaar update?\nResolution: Aadhaar-bank linkage verification pending at UIDAI. Manual KYC process initiated. Customer to submit Form 60/61 if PAN not available."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10116 (KYC)",
+    "category": "KYC",
+    "text": "Category: KYC | Risk: Low\nCustomer Query: I updated my address but KYC is still showing old address\nResolution: Address update request in processing queue. Physical verification of new address to be done by field officer. ETA: 3-5 working days."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10121 (KYC)",
+    "category": "KYC",
+    "text": "Category: KYC | Risk: Medium\nCustomer Query: My NRI account KYC is expiring next month\nResolution: NRI KYC renewal initiated. Customer to submit valid passport copy, overseas address proof, and FEMA declaration."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10126 (KYC)",
+    "category": "KYC",
+    "text": "Category: KYC | Risk: Medium\nCustomer Query: My company account KYC documents were submitted but account is still restricted\nResolution: Corporate KYC under compliance review. Board resolution and latest MCA filings required. Account to be unblocked within 5 working days."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10131 (KYC)",
+    "category": "KYC",
+    "text": "Category: KYC | Risk: Medium\nCustomer Query: I can't link my Aadhaar due to name mismatch\nResolution: Name mismatch between bank records and Aadhaar identified. Branch visit required with gazette notification or court affidavit for name correction."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10136 (KYC)",
+    "category": "KYC",
+    "text": "Category: KYC | Risk: Low\nCustomer Query: Why is my account marked as dormant?\nResolution: Account dormant due to no transactions in 24 months. Reactivation requires KYC re-submission and minimum transaction at branch."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10141 (KYC)",
+    "category": "KYC",
+    "text": "Category: KYC | Risk: Medium\nCustomer Query: My PAN verification is failing on net banking\nResolution: PAN verification failure traced to Income Tax database discrepancy. Customer advised to visit nearest Income Tax office to rectify mismatch."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10146 (KYC)",
+    "category": "KYC",
+    "text": "Category: KYC | Risk: Low\nCustomer Query: I need to update my mobile number for KYC\nResolution: Mobile number update request received. OTP sent to old number for confirmation. If old number unavailable, branch visit with ID proof required."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10151 (Account Access)",
+    "category": "Account Access",
+    "text": "Category: Account Access | Risk: Low\nCustomer Query: I'm unable to login to my net banking account\nResolution: Net banking access suspended after 3 failed login attempts. Account unlocked. New IPIN to be generated via ATM or branch."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10156 (Account Access)",
+    "category": "Account Access",
+    "text": "Category: Account Access | Risk: Low\nCustomer Query: My account is showing negative balance but I didn't overdraw\nResolution: Negative balance due to system fee applied at month-end. Reversal processed. Customer opted out of overdraft facility."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10161 (Account Access)",
+    "category": "Account Access",
+    "text": "Category: Account Access | Risk: Low\nCustomer Query: I forgot my ATM PIN and can't reset it online\nResolution: ATM PIN reset link sent to registered email. Alternatively, regenerate PIN via IVR by pressing *2 after balance enquiry."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10166 (Account Access)",
+    "category": "Account Access",
+    "text": "Category: Account Access | Risk: Low\nCustomer Query: My salary credit is delayed by 3 days\nResolution: Employer's payroll batch delayed — affecting multiple accounts. Salary credited. Customer advised to contact HR for future delays."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10171 (Account Access)",
+    "category": "Account Access",
+    "text": "Category: Account Access | Risk: Low\nCustomer Query: I need to close my account but there are pending charges\nResolution: Account closure request received. Pending charges: ₹5,000. Statement emailed. Account will be closed after charge settlement within 7 days."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10172 (Account Access)",
+    "category": "Account Access",
+    "text": "Category: Account Access | Risk: Low\nCustomer Query: I need to close my account but there are pending charges\nResolution: Account closure request received. Pending charges: ₹10,000. Statement emailed. Account will be closed after charge settlement within 7 days."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10174 (Account Access)",
+    "category": "Account Access",
+    "text": "Category: Account Access | Risk: Low\nCustomer Query: I need to close my account but there are pending charges\nResolution: Account closure request received. Pending charges: ₹3,500. Statement emailed. Account will be closed after charge settlement within 7 days."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10176 (Account Access)",
+    "category": "Account Access",
+    "text": "Category: Account Access | Risk: Low\nCustomer Query: My fixed deposit matured but amount not credited\nResolution: FD maturity amount of ₹25,000 queued for credit. Delay due to bank holiday. Amount to be credited next working day with applicable interest."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10177 (Account Access)",
+    "category": "Account Access",
+    "text": "Category: Account Access | Risk: Low\nCustomer Query: My fixed deposit matured but amount not credited\nResolution: FD maturity amount of ₹3,500 queued for credit. Delay due to bank holiday. Amount to be credited next working day with applicable interest."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10179 (Account Access)",
+    "category": "Account Access",
+    "text": "Category: Account Access | Risk: Low\nCustomer Query: My fixed deposit matured but amount not credited\nResolution: FD maturity amount of ₹10,000 queued for credit. Delay due to bank holiday. Amount to be credited next working day with applicable interest."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10180 (Account Access)",
+    "category": "Account Access",
+    "text": "Category: Account Access | Risk: Low\nCustomer Query: My fixed deposit matured but amount not credited\nResolution: FD maturity amount of ₹15,000 queued for credit. Delay due to bank holiday. Amount to be credited next working day with applicable interest."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10181 (Account Access)",
+    "category": "Account Access",
+    "text": "Category: Account Access | Risk: Low\nCustomer Query: I want to add my wife as a joint account holder\nResolution: Joint account request initiated. Both holders to visit branch with PAN, Aadhaar, and photographs for mandate form signing."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10186 (Account Access)",
+    "category": "Account Access",
+    "text": "Category: Account Access | Risk: Medium\nCustomer Query: My cheque was returned even though I had sufficient balance\nResolution: Cheque return investigated. Signature mismatch detected. New cheque book issued. Customer advised to submit fresh signature card at branch."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10191 (Account Access)",
+    "category": "Account Access",
+    "text": "Category: Account Access | Risk: Low\nCustomer Query: Why was my NEFT transfer delayed?\nResolution: NEFT transfer queued in last batch of the day. Amount credited next working day. Customer informed of NEFT cut-off timings."
+  },
+  {
+    "doc_type": "Past Support Ticket",
+    "source": "TKT-10196 (Account Access)",
+    "category": "Account Access",
+    "text": "Category: Account Access | Risk: Low\nCustomer Query: I can't see my recent transactions in the app\nResolution: App sync issue identified. Cache cleared from backend. Customer advised to log out and log back in. Transactions visible after refresh."
+  }
+]
