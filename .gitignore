@@ -1,0 +1,12 @@
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.DS_Store
+.streamlit/secrets.toml
+
+# Local SQLite runtime logs (DB can be rebuilt via src/db_setup.py)
+*.log

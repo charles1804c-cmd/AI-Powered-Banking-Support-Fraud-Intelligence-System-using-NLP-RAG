@@ -99,9 +99,14 @@ class RiskAssessor:
     """Combines NLP signals and optional transaction metadata to output High/Medium/Low risk."""
 
     def __init__(self) -> None:
-        if not (MODEL_DIR / "fraud_risk_classifier.joblib").exists():
+        try:
+            if not (MODEL_DIR / "fraud_risk_classifier.joblib").exists():
+                train_fraud_risk_model()
+            self.tx_model = joblib.load(MODEL_DIR / "fraud_risk_classifier.joblib")
+        except Exception:
+            # Retrain automatically if scikit-learn version differs (e.g., Streamlit Cloud)
             train_fraud_risk_model()
-        self.tx_model = joblib.load(MODEL_DIR / "fraud_risk_classifier.joblib")
+            self.tx_model = joblib.load(MODEL_DIR / "fraud_risk_classifier.joblib")
 
     def score_transaction(self, tx_dict: dict) -> float:
         """Return probability (0-1) that a transaction is fraudulent."""

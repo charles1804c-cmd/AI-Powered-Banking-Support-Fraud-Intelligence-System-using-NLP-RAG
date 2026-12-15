@@ -95,10 +95,16 @@ class NLPAnalyzer:
     """Loads trained NLP models and analyzes incoming customer queries."""
 
     def __init__(self) -> None:
-        if not (MODEL_DIR / "intent_classifier.joblib").exists():
+        try:
+            if not (MODEL_DIR / "intent_classifier.joblib").exists():
+                train_nlp_models()
+            self.intent_model = joblib.load(MODEL_DIR / "intent_classifier.joblib")
+            self.sentiment_model = joblib.load(MODEL_DIR / "sentiment_classifier.joblib")
+        except Exception:
+            # Retrain automatically if scikit-learn version differs (e.g., Streamlit Cloud)
             train_nlp_models()
-        self.intent_model = joblib.load(MODEL_DIR / "intent_classifier.joblib")
-        self.sentiment_model = joblib.load(MODEL_DIR / "sentiment_classifier.joblib")
+            self.intent_model = joblib.load(MODEL_DIR / "intent_classifier.joblib")
+            self.sentiment_model = joblib.load(MODEL_DIR / "sentiment_classifier.joblib")
 
     def analyze(self, query_text: str) -> dict:
         """Return intent, confidence, sentiment, and urgency assessment."""
